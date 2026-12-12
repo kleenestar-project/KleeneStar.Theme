@@ -30,6 +30,7 @@ namespace KleeneStar.Theme
     /// </remarks>
     [Name("kleenestar.theme:plugin.name")]
     [Description("kleenestar.theme:plugin.description")]
+    [Icon("/assets/img/kleenestar.theme.svg")]
     [Application<KleeneStarApplication>()]
     [Application<KleeneStarPortalApplication>()]
     [Dependency("webexpress.webapp")]
