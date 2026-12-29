@@ -91,6 +91,7 @@
 
 /* the navigation keeps readable ink on the pastel header */
 html[data-wx-theme="light"] #wx-header {
+    --wx-focus-ring-color: var(--wx-body-color);
     background: #d4e3f5;
     border-bottom: 1px solid var(--wx-border-color);
 }
@@ -128,6 +129,7 @@ html[data-wx-theme="light"] :is(#wx-header-appnavigator, #wx-header-notification
     --wx-heading-color: #e5edf9;
     --wx-border-color: #576e8e;
     --wx-border-color-translucent: rgba(255, 255, 255, 0.18);
+    --wx-form-border-color: #7f95b3;
     --wx-link-color: #abc9e8;
     --wx-link-color-rgb: 171, 201, 232;
     --wx-link-hover-color: #e5edf9;
