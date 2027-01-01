@@ -62,7 +62,14 @@ redefines the `--wx-*` tokens under `:root, [data-wx-theme="light"]` and under
 - on light pages `.text-secondary` and `.btn-outline-secondary` take the theme's
   `--wx-secondary-text-emphasis`: the framework writes them in `--wx-secondary`, which in these
   themes is a pastel *surface* colour - section captions, hints and the theme/mode selectors were
-  barely readable (seen on the portal home and the profile cards).
+  barely readable (seen on the portal home and the profile cards);
+- the header sets `--wx-focus-ring-color` to its own ink, and a scheme whose surfaces leave the
+  framework's frame of a form field below 3:1 sets `--wx-form-border-color`.
+
+**A season keeps the contrast of `KleeneStar.Core/docs/kleenestar.accessibility.md`** in both schemes
+and on each of its surfaces: 4.5:1 for text, 3:1 for the frame of a field and the focus ring. The
+pastel fills (`--wx-primary` and its siblings) are never a color of text; text on them takes the
+matching `--wx-…-contrast` token.
 
 Everything else follows from the tokens - the paper-white reading view of a record
 (`kleenestar.css`) reads `--wx-body-bg` and becomes the season's paper.
@@ -81,7 +88,8 @@ and the application default (`LightTheme`) applies.
 2. Add `Assets/css/<name>.theme.css` with the import line and both token blocks, and
    `Assets/img/<name>.svg`.
 3. Add `theme.<name>.name` / `.description` to `Internationalization/en` and `de`.
-4. Add the type to `UnitTestThemes.Themes` and run the tests.
+4. Add the type to `UnitTestThemes.Themes` and run the tests; `ColorsKeepTheContrast` names a
+   color that is too pale.
 
 ## Not covered
 

@@ -91,6 +91,7 @@
 
 /* the navigation keeps readable ink on the pastel header */
 html[data-wx-theme="light"] #wx-header {
+    --wx-focus-ring-color: var(--wx-body-color);
     background: #f2dce5;
     border-bottom: 1px solid var(--wx-border-color);
 }
